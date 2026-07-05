@@ -1,0 +1,6 @@
+{
+  "name": "EDDY YUNG AI",
+  "description": "Complete AI Super App featuring conversational AI, code generation, website builder, document generator, image & video production studio, presentation maker, and deep search engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
